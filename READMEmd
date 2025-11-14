@@ -1,0 +1,21 @@
+# Movie Explorer
+
+A simple movie search app that allows you to explore movies by searching for titles. This app fetches movie data from the TMDb API and displays it in the form of movie cards.
+
+## Features:
+- Search for movies by title
+- Displays movie posters, titles, and descriptions
+
+## How to Use:
+1. Clone the repository: `git clone <repository-url>`
+2. Open the `index.html` file in your browser.
+3. Type a movie name in the search bar and hit "Search" to view the results.
+
+## Technologies Used:
+- HTML
+- CSS
+- JavaScript
+- TMDb API
+
+## License:
+This project is open-source and available under the MIT License.
